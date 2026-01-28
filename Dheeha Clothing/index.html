@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dheeha Clothing- Clothing Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <h1>Dheeha Clothing</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+            <span onclick="toggleCart()" class="cart-display">Cart: <span id="cart-count">0</span></span>
+        </nav>
+    </header>
+
+    <!-- Cart Popup -->
+    <div id="cart-popup" class="cart-popup">
+        <h3>Your Cart</h3>
+        <ul id="cart-items">
+            <!-- Items will be added here -->
+        </ul>
+        <button onclick="closeCart()">Close</button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>Welcome to Dheeha Clothing</h2>
+        <p>Discover your style with our latest clothing collection!</p>
+        <button onclick="scrollToProducts()">Shop Now</button>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product-list">
+            <div class="product">
+                <img src="./oversized.jpg" alt="T-Shirt">
+                <h3>Casual T-Shirt</h3>
+                <p>$20</p>
+                <button onclick="addToCart('Casual T-Shirt')">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./jeans.jfif" alt="Jeans">
+                <h3>Denim Jeans</h3>
+                <p>$35</p>
+                <button onclick="addToCart('Denim Jeans')">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="./leather2.webp" alt="Jacket">
+                <h3>Leather Jacket</h3>
+                <p>$60</p>
+                <button onclick="addToCart('Leather Jacket')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="contactForm(event)">
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea placeholder="Your Message" required></textarea><br>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Dheeha Clothing. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
